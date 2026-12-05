@@ -1,0 +1,1 @@
+[{"data": [{"id": "1", "username": "a_example"}, {"id": "2", "username": "b_example"}], "meta": {"next_token": "abc"}}, {"data": [{"id": "2", "username": "b_example"}, {"id": "3", "username": "c_example"}], "meta": {}}]
